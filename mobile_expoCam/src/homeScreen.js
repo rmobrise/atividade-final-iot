@@ -64,10 +64,10 @@ const HomeScreen = () => {
     }
   }
 
-  // Consulta imediatamente e depois a cada 3 segundos
+
   useEffect(() => {
     atualizarDados();
-    const intervalo = setInterval(atualizarDados, 3000);
+    const intervalo = setInterval(atualizarDados, 2950);
     return () => clearInterval(intervalo);
   }, []);
 
